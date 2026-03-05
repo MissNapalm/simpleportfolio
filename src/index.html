@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="frame-border"></div>
+    <div class="frame-corner corner-tl"></div>
+    <div class="frame-corner corner-tr"></div>
+    <div class="frame-corner corner-bl"></div>
+    <div class="frame-corner corner-br"></div>
+    <div class="corner-diamond diamond-tl"></div>
+    <div class="corner-diamond diamond-tr"></div>
+    <div class="corner-diamond diamond-bl"></div>
+    <div class="corner-diamond diamond-br"></div>
+    <div class="edge-ornament edge-top"></div>
+    <div class="edge-ornament edge-bottom"></div>
+    <div class="edge-ornament edge-left"></div>
+    <div class="edge-ornament edge-right"></div>
+    <canvas class="filigree-canvas" id="filigree"></canvas>
+
+    <button class="theme-toggle" aria-label="Toggle theme" type="button">
+        <svg class="icon-moon" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+    </button>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/projects.html">Projects</a>
+        <a href="pages/contact.html">Contact</a>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-left">
+            <h1>Welcome.</h1>
+        </div>
+        <div class="divider"></div>
+        <div class="hero-right">
+            <p>My name is Sarah Clark. I am a frontend developer and a cybersecurity specialist. UI and UX design are in the DNA of who I am, having practiced art and graphic design most of my life. I also specialize in cybersecurity, having put in over 7,000 hours of self-study over the past 6 years. I think like both an attacker and a defender to build systems with security baked in from the start. I have also done projects in machine learning, AI, and computer vision.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
